@@ -1,0 +1,13 @@
+# LANStream Server — Windows requirements
+# Install with:  pip install -r requirements_server.txt
+
+# Core capture
+dxcam          # GPU-backed DirectX capture (requires NVIDIA/AMD/Intel GPU)
+numpy          # frame buffer handling
+
+# NOTE: ffmpeg.exe must be installed separately and added to PATH.
+# Download: https://ffmpeg.org/download.html  (choose a build with NVENC support)
+# Recommended: BtbN/FFmpeg-Builds from GitHub (full GPL build)
+
+# Optional but recommended
+mss            # GDI fallback capture if dxcam fails

@@ -1,0 +1,204 @@
+2026-05-07 22:35:56,144 [INFO] lanstream.client: Session: 'wayland',  desktop: 'kde'
+2026-05-07 22:35:56,145 [INFO] lanstream.client: Platform: Wayland (xcb fallback)
+2026-05-07 22:35:56,145 [INFO] lanstream.client: LANStream Client v2.0.0 — Python 3.14.4
+2026-05-07 22:35:56,417 [INFO] lanstream.client: LANStream Client v2.0.0 — Linux
+2026-05-07 22:38:08,776 [INFO] lanstream.client: Session: 'wayland',  desktop: 'kde'
+2026-05-07 22:38:08,777 [INFO] lanstream.client: Platform: Wayland (xcb fallback)
+2026-05-07 22:38:08,777 [INFO] lanstream.client: LANStream Client v2.0.0 — Python 3.14.4
+2026-05-07 22:38:09,034 [INFO] lanstream.client: LANStream Client v2.0.0 — Linux
+2026-05-07 22:38:09,113 [INFO] lanstream.client: OpenGL initialized (core profile 3.3)
+2026-05-07 22:38:33,544 [INFO] lanstream.client: Auto-reconnect → 192.168,1,7
+2026-05-07 22:38:38,042 [INFO] lanstream.client: Auto-reconnect → 192.168,1,7
+2026-05-07 22:38:44,491 [INFO] lanstream.client: Auto-reconnect → 192.168,1,7
+2026-05-07 22:38:52,458 [INFO] lanstream.client: Auto-reconnect → 192.168,1,7
+2026-05-07 22:38:56,900 [INFO] lanstream.client: Session: 'wayland',  desktop: 'kde'
+2026-05-07 22:38:56,901 [INFO] lanstream.client: Platform: Wayland (xcb fallback)
+2026-05-07 22:38:56,901 [INFO] lanstream.client: LANStream Client v2.0.0 — Python 3.14.4
+2026-05-07 22:38:57,146 [INFO] lanstream.client: LANStream Client v2.0.0 — Linux
+2026-05-07 22:38:57,212 [INFO] lanstream.client: OpenGL initialized (core profile 3.3)
+2026-05-07 22:39:20,455 [INFO] lanstream.client: Auto-reconnect → 192.168.1.7
+2026-05-07 22:39:34,133 [INFO] lanstream.client: Auto-reconnect → 192.168.1.7
+2026-05-07 22:43:15,324 [INFO] lanstream.client: Session: 'wayland',  desktop: 'kde'
+2026-05-07 22:43:15,324 [INFO] lanstream.client: Platform: Wayland (xcb fallback)
+2026-05-07 22:43:15,324 [INFO] lanstream.client: LANStream Client v2.0.0 — Python 3.14.4
+2026-05-07 22:43:15,575 [INFO] lanstream.client: LANStream Client v2.0.0 — Linux
+2026-05-07 22:44:41,911 [INFO] lanstream.client: Session: 'wayland',  desktop: 'kde'
+2026-05-07 22:44:41,911 [INFO] lanstream.client: Platform: Wayland (xcb fallback)
+2026-05-07 22:44:41,912 [INFO] lanstream.client: LANStream Client v2.0.0 — Python 3.14.4
+2026-05-07 22:44:42,170 [INFO] lanstream.client: LANStream Client v2.0.0 — Linux
+2026-05-07 22:44:42,239 [INFO] lanstream.client: OpenGL initialized (core profile 3.3)
+2026-05-07 22:45:38,542 [INFO] lanstream.client: Auto-reconnect → 192.168.1.7
+2026-05-07 22:45:52,590 [INFO] lanstream.client: Auto-reconnect → 192.168.1.7
+2026-05-07 22:46:20,462 [INFO] lanstream.client: Session: 'wayland',  desktop: 'kde'
+2026-05-07 22:46:20,462 [INFO] lanstream.client: Platform: Wayland (xcb fallback)
+2026-05-07 22:46:20,463 [INFO] lanstream.client: LANStream Client v2.0.0 — Python 3.14.4
+2026-05-07 22:46:20,845 [INFO] lanstream.client: LANStream Client v2.0.0 — Linux
+2026-05-07 22:46:20,950 [INFO] lanstream.client: OpenGL initialized (core profile 3.3)
+2026-05-07 22:50:04,639 [INFO] lanstream.client: Session: 'wayland',  desktop: 'kde'
+2026-05-07 22:50:04,639 [INFO] lanstream.client: Platform: Wayland (xcb fallback)
+2026-05-07 22:50:04,639 [INFO] lanstream.client: LANStream Client v2.0.0 — Python 3.14.4
+2026-05-07 22:50:04,893 [INFO] lanstream.client: LANStream Client v2.0.0 — Linux
+2026-05-07 22:50:04,958 [INFO] lanstream.client: OpenGL initialized (core profile 3.3)
+2026-05-07 22:50:53,542 [INFO] lanstream.client: Auto-reconnect → 192.168.1.7
+2026-05-07 22:52:42,887 [INFO] lanstream.client: Session: 'wayland',  desktop: 'kde'
+2026-05-07 22:52:42,887 [INFO] lanstream.client: Platform: Wayland (xcb fallback)
+2026-05-07 22:52:42,887 [INFO] lanstream.client: LANStream Client v2.0.0 — Python 3.14.4
+2026-05-07 22:52:43,239 [INFO] lanstream.client: LANStream Client v2.0.0 — Linux
+2026-05-07 22:52:43,318 [INFO] lanstream.client: OpenGL initialized (core profile 3.3)
+2026-05-07 22:52:56,480 [INFO] lanstream.client: Using local IP 192.168.1.5 for TCP + RTP
+2026-05-07 22:53:30,680 [INFO] lanstream.client: Using local IP 192.168.1.5 for TCP + RTP
+2026-05-07 23:04:21,106 [INFO] lanstream.client: Session: 'wayland',  desktop: 'kde'
+2026-05-07 23:04:21,110 [INFO] lanstream.client: Platform: Wayland (xcb fallback)
+2026-05-07 23:04:21,110 [INFO] lanstream.client: LANStream Client v2.0.0 — Python 3.14.4
+2026-05-07 23:04:21,448 [INFO] lanstream.client: LANStream Client v2.0.0 — Linux
+2026-05-07 23:04:21,535 [INFO] lanstream.client: OpenGL initialized (core profile 3.3)
+2026-05-07 23:04:30,182 [INFO] lanstream.client: Using local IP 192.168.1.5 for TCP + RTP
+2026-05-07 23:04:30,245 [INFO] lanstream.client: Registered; RTP port = 5004
+2026-05-07 23:04:30,245 [INFO] lanstream.client: Starting RTP receiver on port 5004
+2026-05-07 23:04:30,247 [INFO] lanstream.client: Opening RTP stream on UDP port 5004 (SDP)
+2026-05-07 23:04:41,798 [INFO] lanstream.client: Session: 'wayland',  desktop: 'kde'
+2026-05-07 23:04:41,798 [INFO] lanstream.client: Platform: Wayland (xcb fallback)
+2026-05-07 23:04:41,798 [INFO] lanstream.client: LANStream Client v2.0.0 — Python 3.14.4
+2026-05-07 23:04:42,160 [INFO] lanstream.client: LANStream Client v2.0.0 — Linux
+2026-05-07 23:04:42,252 [INFO] lanstream.client: OpenGL initialized (core profile 3.3)
+2026-05-07 23:04:48,700 [INFO] lanstream.client: Using local IP 192.168.1.5 for TCP + RTP
+2026-05-07 23:04:48,725 [INFO] lanstream.client: Registered; RTP port = 5006
+2026-05-07 23:04:48,726 [INFO] lanstream.client: Starting RTP receiver on port 5006
+2026-05-07 23:04:48,730 [INFO] lanstream.client: Opening RTP stream on UDP port 5006 (SDP)
+2026-05-07 23:04:58,757 [INFO] lanstream.client: RTP container opened — waiting for video stream…
+2026-05-07 23:05:08,772 [ERROR] lanstream.client: RTP decode error: [Errno 110] Connection timed out: '<none>'
+2026-05-07 23:05:08,773 [WARNING] lanstream.client: Connection lost
+2026-05-07 23:05:08,773 [INFO] lanstream.client: RTP receiver thread stopped
+2026-05-07 23:05:11,625 [INFO] lanstream.client: Auto-reconnect → 192.168.1.7
+2026-05-07 23:05:11,628 [INFO] lanstream.client: Using local IP 192.168.1.5 for TCP + RTP
+2026-05-07 23:05:11,665 [INFO] lanstream.client: Registered; RTP port = 5008
+2026-05-07 23:05:11,665 [INFO] lanstream.client: Starting RTP receiver on port 5008
+2026-05-07 23:05:11,666 [INFO] lanstream.client: Opening RTP stream on UDP port 5008 (SDP)
+2026-05-07 23:05:21,684 [INFO] lanstream.client: RTP container opened — waiting for video stream…
+2026-05-07 23:05:31,699 [ERROR] lanstream.client: RTP decode error: [Errno 110] Connection timed out: '<none>'
+2026-05-07 23:05:31,699 [WARNING] lanstream.client: Connection lost
+2026-05-07 23:05:31,699 [INFO] lanstream.client: RTP receiver thread stopped
+2026-05-07 23:05:34,551 [INFO] lanstream.client: Auto-reconnect → 192.168.1.7
+2026-05-07 23:05:34,553 [INFO] lanstream.client: Using local IP 192.168.1.5 for TCP + RTP
+2026-05-07 23:05:34,699 [INFO] lanstream.client: Registered; RTP port = 5010
+2026-05-07 23:05:34,700 [INFO] lanstream.client: Starting RTP receiver on port 5010
+2026-05-07 23:05:34,700 [INFO] lanstream.client: Opening RTP stream on UDP port 5010 (SDP)
+2026-05-07 23:05:44,720 [INFO] lanstream.client: RTP container opened — waiting for video stream…
+2026-05-07 23:05:54,734 [ERROR] lanstream.client: RTP decode error: [Errno 110] Connection timed out: '<none>'
+2026-05-07 23:05:54,734 [WARNING] lanstream.client: Connection lost
+2026-05-07 23:05:54,734 [INFO] lanstream.client: RTP receiver thread stopped
+2026-05-07 23:05:57,590 [INFO] lanstream.client: Auto-reconnect → 192.168.1.7
+2026-05-07 23:05:57,593 [INFO] lanstream.client: Using local IP 192.168.1.5 for TCP + RTP
+2026-05-07 23:06:07,063 [INFO] lanstream.client: Auto-reconnect → 192.168.1.7
+2026-05-07 23:06:07,066 [INFO] lanstream.client: Using local IP 192.168.1.5 for TCP + RTP
+2026-05-07 23:10:11,608 [INFO] lanstream.client: Session: 'wayland',  desktop: 'kde'
+2026-05-07 23:10:11,613 [INFO] lanstream.client: Platform: Wayland (xcb fallback)
+2026-05-07 23:10:11,613 [INFO] lanstream.client: LANStream Client v2.0.0 — Python 3.14.4
+2026-05-07 23:10:12,083 [INFO] lanstream.client: LANStream Client v2.0.0 — Linux
+2026-05-07 23:10:12,199 [INFO] lanstream.client: OpenGL initialized (core profile 3.3)
+2026-05-07 23:10:23,132 [INFO] lanstream.client: Using local IP 192.168.1.5 for TCP + RTP
+2026-05-07 23:10:23,180 [INFO] lanstream.client: Registered; RTP port = 5004
+2026-05-07 23:10:23,180 [INFO] lanstream.client: Starting RTP receiver on port 5004
+2026-05-07 23:10:23,183 [INFO] lanstream.client: Opening RTP stream on UDP port 5004 (SDP)
+2026-05-07 23:10:33,207 [INFO] lanstream.client: RTP container opened — waiting for video stream…
+2026-05-07 23:10:43,224 [ERROR] lanstream.client: RTP decode error: [Errno 110] Connection timed out: '<none>'
+2026-05-07 23:10:43,224 [WARNING] lanstream.client: Connection lost
+2026-05-07 23:10:43,224 [INFO] lanstream.client: RTP receiver thread stopped
+2026-05-07 23:10:46,076 [INFO] lanstream.client: Auto-reconnect → 192.168.1.7
+2026-05-07 23:10:46,078 [INFO] lanstream.client: Using local IP 192.168.1.5 for TCP + RTP
+2026-05-07 23:10:46,156 [INFO] lanstream.client: Registered; RTP port = 5006
+2026-05-07 23:10:46,157 [INFO] lanstream.client: Starting RTP receiver on port 5006
+2026-05-07 23:10:46,159 [INFO] lanstream.client: Opening RTP stream on UDP port 5006 (SDP)
+2026-05-07 23:10:56,177 [INFO] lanstream.client: RTP container opened — waiting for video stream…
+2026-05-07 23:11:06,192 [ERROR] lanstream.client: RTP decode error: [Errno 110] Connection timed out: '<none>'
+2026-05-07 23:11:06,192 [WARNING] lanstream.client: Connection lost
+2026-05-07 23:11:06,192 [INFO] lanstream.client: RTP receiver thread stopped
+2026-05-07 23:11:09,043 [INFO] lanstream.client: Auto-reconnect → 192.168.1.7
+2026-05-07 23:11:09,045 [INFO] lanstream.client: Using local IP 192.168.1.5 for TCP + RTP
+2026-05-07 23:11:09,143 [INFO] lanstream.client: Registered; RTP port = 5008
+2026-05-07 23:11:09,143 [INFO] lanstream.client: Starting RTP receiver on port 5008
+2026-05-07 23:11:09,144 [INFO] lanstream.client: Opening RTP stream on UDP port 5008 (SDP)
+2026-05-07 23:11:19,172 [INFO] lanstream.client: RTP container opened — waiting for video stream…
+2026-05-07 23:11:29,187 [ERROR] lanstream.client: RTP decode error: [Errno 110] Connection timed out: '<none>'
+2026-05-07 23:11:29,187 [WARNING] lanstream.client: Connection lost
+2026-05-07 23:11:29,187 [INFO] lanstream.client: RTP receiver thread stopped
+2026-05-07 23:11:32,042 [INFO] lanstream.client: Auto-reconnect → 192.168.1.7
+2026-05-07 23:11:32,047 [INFO] lanstream.client: Using local IP 192.168.1.5 for TCP + RTP
+2026-05-07 23:13:21,542 [INFO] lanstream.client: Auto-reconnect → 192.168.1.7
+2026-05-07 23:13:21,545 [INFO] lanstream.client: Using local IP 192.168.1.5 for TCP + RTP
+2026-05-07 23:13:21,654 [INFO] lanstream.client: Registered; RTP port = 5004
+2026-05-07 23:13:21,654 [INFO] lanstream.client: Starting RTP receiver on port 5004
+2026-05-07 23:13:21,655 [INFO] lanstream.client: Opening RTP stream on UDP port 5004 (SDP)
+2026-05-07 23:13:22,507 [INFO] lanstream.client: RTP container opened — waiting for video stream…
+2026-05-07 23:22:00,711 [INFO] lanstream.client: RTP receiver thread stopped
+2026-05-09 13:06:26,797 [INFO] lanstream.client: Session: 'wayland',  desktop: 'kde'
+2026-05-09 13:06:26,797 [INFO] lanstream.client: Platform: Wayland (xcb fallback)
+2026-05-09 13:06:26,797 [INFO] lanstream.client: LANStream Client v2.0.0 — Python 3.14.4
+2026-05-09 13:06:27,216 [INFO] lanstream.client: LANStream Client v2.0.0 — Linux
+2026-05-09 13:06:27,292 [INFO] lanstream.client: OpenGL initialized (core profile 3.3)
+2026-05-09 13:07:59,726 [INFO] lanstream.client: Using local IP 192.168.1.5 for TCP + RTP
+2026-05-09 13:07:59,791 [INFO] lanstream.client: Registered; RTP port = 5004
+2026-05-09 13:07:59,791 [INFO] lanstream.client: Starting RTP receiver on port 5004
+2026-05-09 13:07:59,798 [INFO] lanstream.client: Opening RTP stream on UDP port 5004 (SDP)
+2026-05-09 13:08:03,033 [INFO] lanstream.client: RTP container opened — waiting for video stream…
+2026-05-09 13:11:42,494 [ERROR] lanstream.client: RTP decode error: [Errno 110] Connection timed out: '<none>'
+2026-05-09 13:11:42,494 [WARNING] lanstream.client: Connection lost
+2026-05-09 13:11:42,498 [INFO] lanstream.client: RTP receiver thread stopped
+2026-05-09 13:11:45,651 [INFO] lanstream.client: Auto-reconnect → 192.168.1.4
+2026-05-09 13:11:45,651 [INFO] lanstream.client: Using local IP 192.168.1.5 for TCP + RTP
+2026-05-09 13:13:07,739 [INFO] lanstream.client: Auto-reconnect → 192.168.1.4
+2026-05-09 13:13:07,739 [INFO] lanstream.client: Using local IP 192.168.1.5 for TCP + RTP
+2026-05-09 13:13:07,793 [INFO] lanstream.client: Registered; RTP port = 5004
+2026-05-09 13:13:07,793 [INFO] lanstream.client: Starting RTP receiver on port 5004
+2026-05-09 13:13:07,794 [INFO] lanstream.client: Opening RTP stream on UDP port 5004 (SDP)
+2026-05-09 13:13:08,580 [INFO] lanstream.client: RTP container opened — waiting for video stream…
+2026-05-09 14:05:38,824 [ERROR] lanstream.client: RTP decode error: [Errno 110] Connection timed out: '<none>'
+2026-05-09 14:05:38,825 [INFO] lanstream.client: RTP receiver thread stopped
+2026-05-09 14:05:38,825 [WARNING] lanstream.client: Connection lost
+2026-05-09 14:05:41,738 [INFO] lanstream.client: Auto-reconnect → 192.168.1.4
+2026-05-09 14:05:41,739 [INFO] lanstream.client: Using local IP 192.168.1.5 for TCP + RTP
+2026-05-09 14:05:45,955 [INFO] lanstream.client: Registered; RTP port = 5006
+2026-05-09 14:05:45,955 [INFO] lanstream.client: Starting RTP receiver on port 5006
+2026-05-09 14:05:45,956 [INFO] lanstream.client: Opening RTP stream on UDP port 5006 (SDP)
+2026-05-09 14:05:46,946 [INFO] lanstream.client: RTP container opened — waiting for video stream…
+2026-05-09 14:30:01,877 [ERROR] lanstream.client: RTP decode error: [Errno 110] Connection timed out: '<none>'
+2026-05-09 14:30:01,878 [WARNING] lanstream.client: Connection lost
+2026-05-09 14:30:01,878 [INFO] lanstream.client: RTP receiver thread stopped
+2026-05-09 14:30:05,033 [INFO] lanstream.client: Auto-reconnect → 192.168.1.4
+2026-05-09 14:30:05,034 [INFO] lanstream.client: Using local IP 192.168.1.5 for TCP + RTP
+2026-05-09 14:30:05,311 [INFO] lanstream.client: Registered; RTP port = 5008
+2026-05-09 14:30:05,311 [INFO] lanstream.client: Starting RTP receiver on port 5008
+2026-05-09 14:30:05,313 [INFO] lanstream.client: Opening RTP stream on UDP port 5008 (SDP)
+2026-05-09 14:30:06,333 [INFO] lanstream.client: RTP container opened — waiting for video stream…
+2026-05-09 15:24:27,984 [ERROR] lanstream.client: RTP decode error: [Errno 110] Connection timed out: '<none>'
+2026-05-09 15:24:27,984 [WARNING] lanstream.client: Connection lost
+2026-05-09 15:24:27,984 [INFO] lanstream.client: RTP receiver thread stopped
+2026-05-09 15:24:31,138 [INFO] lanstream.client: Auto-reconnect → 192.168.1.4
+2026-05-09 15:24:31,139 [INFO] lanstream.client: Using local IP 192.168.1.5 for TCP + RTP
+2026-05-09 15:24:31,368 [INFO] lanstream.client: Registered; RTP port = 5010
+2026-05-09 15:24:31,368 [INFO] lanstream.client: Starting RTP receiver on port 5010
+2026-05-09 15:24:31,370 [INFO] lanstream.client: Opening RTP stream on UDP port 5010 (SDP)
+2026-05-09 15:24:31,951 [INFO] lanstream.client: RTP container opened — waiting for video stream…
+2026-05-09 16:01:02,546 [ERROR] lanstream.client: RTP decode error: [Errno 110] Connection timed out: '<none>'
+2026-05-09 16:01:02,546 [WARNING] lanstream.client: Connection lost
+2026-05-09 16:01:02,546 [INFO] lanstream.client: RTP receiver thread stopped
+2026-05-09 16:01:05,592 [INFO] lanstream.client: Auto-reconnect → 192.168.1.4
+2026-05-09 16:01:05,593 [INFO] lanstream.client: Using local IP 192.168.1.5 for TCP + RTP
+2026-05-09 16:01:06,624 [INFO] lanstream.client: Registered; RTP port = 5012
+2026-05-09 16:01:06,624 [INFO] lanstream.client: Starting RTP receiver on port 5012
+2026-05-09 16:01:06,626 [INFO] lanstream.client: Opening RTP stream on UDP port 5012 (SDP)
+2026-05-09 16:01:07,555 [INFO] lanstream.client: RTP container opened — waiting for video stream…
+2026-05-09 18:24:33,036 [ERROR] lanstream.client: RTP decode error: [Errno 110] Connection timed out: '<none>'
+2026-05-09 18:24:33,037 [WARNING] lanstream.client: Connection lost
+2026-05-09 18:24:33,037 [INFO] lanstream.client: RTP receiver thread stopped
+2026-05-09 18:24:35,892 [INFO] lanstream.client: Auto-reconnect → 192.168.1.4
+2026-05-09 18:24:35,893 [INFO] lanstream.client: Using local IP 192.168.1.5 for TCP + RTP
+2026-05-09 18:24:36,029 [INFO] lanstream.client: Registered; RTP port = 5014
+2026-05-09 18:24:36,029 [INFO] lanstream.client: Starting RTP receiver on port 5014
+2026-05-09 18:24:36,030 [INFO] lanstream.client: Opening RTP stream on UDP port 5014 (SDP)
+2026-05-09 18:24:36,591 [INFO] lanstream.client: RTP container opened — waiting for video stream…
+2026-05-09 19:56:52,778 [ERROR] lanstream.client: RTP decode error: [Errno 110] Connection timed out: '<none>'
+2026-05-09 19:56:52,778 [WARNING] lanstream.client: Connection lost
+2026-05-09 19:56:52,778 [INFO] lanstream.client: RTP receiver thread stopped
+2026-05-09 19:56:55,631 [INFO] lanstream.client: Auto-reconnect → 192.168.1.4
+2026-05-09 19:56:55,631 [INFO] lanstream.client: Using local IP 192.168.1.5 for TCP + RTP

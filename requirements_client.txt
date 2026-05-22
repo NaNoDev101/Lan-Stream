@@ -1,0 +1,18 @@
+# LANStream Client — Linux (Arch / Ubuntu / Debian) requirements
+# Install with:  pip install -r requirements_client.txt
+
+# RTP decode + video
+av             # PyAV — FFmpeg bindings for RTP demux + H.264/HEVC decode
+numpy          # frame buffer handling
+
+# GUI
+PyQt6          # Qt6 Python bindings (includes QOpenGLWidget)
+
+# OpenGL rendering (recommended for lowest display latency)
+PyOpenGL       # Python bindings to system OpenGL
+
+# System packages needed (Arch):
+#   sudo pacman -S ffmpeg qt6-base python-pyqt6
+#
+# System packages needed (Ubuntu/Debian):
+#   sudo apt install ffmpeg libavcodec-dev libavformat-dev python3-pyqt6
